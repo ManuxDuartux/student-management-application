@@ -1,0 +1,32 @@
+
+  .profile-page {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    padding-top: 80px;
+    max-width: 800px;
+    margin: auto;
+  }
+
+  .profile-info {
+    margin-top: 20px;
+  }
+  
+  .profile-info p {
+    margin: 10px 0;
+  }
+  
+  button {
+    margin-top: 20px;
+    padding: 10px 15px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  button:hover {
+    background-color: #0056b3;
+  }
+
+

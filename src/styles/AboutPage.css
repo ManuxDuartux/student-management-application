@@ -1,0 +1,64 @@
+
+  .about-page {
+    text-align: center;
+    padding-top: 20px;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+  }
+  
+  .about-page h1 {
+    margin-bottom: 20px;
+    padding-top: 120px;
+    font-size: 2.5rem;
+    color: white;
+  }
+  
+  .about-page section {
+    margin-bottom: 40px;
+    color: white;
+  }
+  .about{
+    background-color: rgba(0, 0, 0, 0.5);
+  }
+  
+  .about-page h2 {
+    margin-bottom: 10px;
+    font-size: 2rem;
+  }
+  
+  .about-page p {
+    font-size: 1.2rem;
+  }
+
+
+  .contentaboutpage {
+    background-image: url('../assets/about.jpg'); /* Use your image path */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 40px 20px;
+  }
+
+  /* Footer Styling */
+.footer {
+    background-color: #282c34;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+  }
+  
+  .contact-section {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  .contact-section h2 {
+    margin-bottom: 10px;
+    font-size: 1.8rem;
+  }
+  
+  .contact-section p {
+    margin: 5px 0;
+    font-size: 1.2rem;
+  }

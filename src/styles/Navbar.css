@@ -1,0 +1,40 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #BFDDF3; /* Cor de fundo desejada */
+    padding: 30px 20px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000; /* Para garantir que a navbar fique acima de outros elementos */
+  }
+  
+  .navbar-logo {
+    height: 100px; /* Ajustar o tamanho do logo conforme necessário */
+    width: 100px;
+    padding-left: 450px; /* Ajustar o alinhamento conforme necessário */
+  }
+  
+  .navbar-logo-link {
+    display: flex;
+    align-items: center;
+  }
+  
+  .navbar-links {
+    display: flex;
+    padding-right: 150px;
+  }
+  
+  .navbar-link {
+    margin-left: 20px;
+    color: #282c34;
+    text-decoration: none;
+    font-size: 16px;
+  }
+  
+  .navbar-link:hover {
+    text-decoration: underline;
+  }
+  
